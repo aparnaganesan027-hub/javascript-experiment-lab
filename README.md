@@ -1,4 +1,4 @@
-##Student Record Explorer
+#Student Record Explorer
 
 Student Record Explorer is an interactive web application developed using HTML, CSS, and JavaScript to manage student records efficiently.
 
