@@ -53,3 +53,16 @@ javascript-experiment-lab/
 ├── style.css
 ├── script.js
 └── README.md
+## File Descriptions
+
+| File | Description |
+| :--- | :--- |
+| `index.html` | Defines the page structure, forms, dashboard cards, and records table. |
+| `style.css` | Handles the responsive layout, color theme, grade badges, and UI styling. |
+| `script.js` | Implements all logic including CRUD operations, sorting, filtering, subject-wise averages, JSON/CSV file handling, and `localStorage` persistence. |
+| `README.md` | Project documentation, features, setup steps, and usage guide. |
+
+## Author
+
+- **Aparna Ganesan**
+- **GitHub:** [aparnaganesan027-hub](https://github.com/aparnaganesan027-hub)
