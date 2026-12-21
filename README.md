@@ -46,8 +46,6 @@ Click here to view the project: [https://aparnaganesan027-hub.github.io/javascri
 6. Reset sample data whenever required.
 
 ## Project Structure
-
-```text
 javascript-experiment-lab/
 ├── index.html
 ├── style.css
