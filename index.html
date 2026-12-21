@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Record Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>Student Record Explorer</h1>
+        <p class="subtitle">
+          Functions, Arrays, Strings, Objects &amp; Browser File Handling
+        </p>
+      </div>
+      <div class="header-actions">
+        <button id="exportBtn" class="btn btn-secondary" type="button">
+          Export JSON
+        </button>
+        <label class="btn btn-secondary file-label" for="importInput">
+          Import JSON
+        </label>
+        <input id="importInput" type="file" accept=".json,application/json" hidden />
+        <button id="resetBtn" class="btn btn-outline" type="button">
+          Reset Sample Data
+        </button>
+      </div>
+    </header>
+
+    <div id="statusBanner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+    <section class="stats-grid" aria-label="Summary statistics">
+      <div class="stat-card">
+        <span class="stat-label">Total Records</span>
+        <strong id="totalCount" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Average Mark</span>
+        <strong id="averageMark" class="stat-value">0.0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Highest Mark</span>
+        <strong id="highestMark" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Top Grade</span>
+        <strong id="topGrade" class="stat-value">-</strong>
+      </div>
+    </section>
+
+    <main class="main-grid">
+      <section class="card">
+        <h2>Add Student Record</h2>
+        <form id="studentForm" novalidate>
+          <div class="form-group">
+            <label for="studentName">Student Name</label>
+            <input
+              id="studentName"
+              type="text"
+              placeholder="e.g., Meera"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="studentSubject">Subject</label>
+            <input
+              id="studentSubject"
+              type="text"
+              placeholder="e.g., Physics"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="studentMark">Mark (0 - 100)</label>
+            <input
+              id="studentMark"
+              type="number"
+              min="0"
+              max="100"
+              step="1"
+              placeholder="e.g., 88"
+              required
+            />
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            Add Record
+          </button>
+        </form>
+      </section>
+
+      <section class="card">
+        <div class="table-header">
+          <h2>Student Records</h2>
+          <div class="search-wrap">
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search by name or subject..."
+              aria-label="Search student records"
+            />
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Mark</th>
+                <th>Grade</th>
+                <th class="text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody id="recordsBody"></tbody>
+          </table>
+        </div>
+        <p id="emptyState" class="empty-state hidden">
+          No matching student records found.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built with vanilla HTML, CSS &amp; JavaScript — no server, database, or external libraries required.
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
